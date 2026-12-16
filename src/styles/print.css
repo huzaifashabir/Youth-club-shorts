@@ -1,0 +1,14 @@
+@media print {
+  .navbar, .footer, .skip-link, .sharebar, .rnav, .rhead__back, .strip, .btn { display: none !important; }
+  body { background: #fff !important; color: #000; font-size: 12pt; }
+  .rhead { background: #fff !important; color: #000 !important; padding: 0 0 12pt; border-bottom: 2px solid #000; }
+  .rhead h1 { font-size: 28pt; color: #000; }
+  .rhead__carry, .rhead__carry strong, .rhead__demo { color: #000 !important; }
+  .section { padding-block: 12pt; }
+  .container { width: 100%; }
+  .rbody__grid { grid-template-columns: 1fr !important; }
+  .ledger { border: 1px solid #000; }
+  .ledger tfoot th, .ledger tfoot td, .ledger__sub th, .ledger__sub td { background: #eee !important; color: #000 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .tag--demo { border: 1px solid #000; background: #fff; color: #000; }
+  main::after { content: 'Youth Club Unofficial: an independent, unofficial community. Not affiliated with Youth Club.'; display: block; margin-top: 18pt; font-size: 9pt; color: #444; }
+}

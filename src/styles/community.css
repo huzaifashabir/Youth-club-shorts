@@ -1,0 +1,30 @@
+.comm--fb { background: var(--white); border-block: 1px solid var(--border); }
+.comm__list { display: grid; gap: 14px; }
+.comm__list--two { grid-template-columns: 1fr 1fr; gap: 20px; }
+.comm__note { margin-top: 36px; color: var(--text-3); max-width: 60ch; }
+
+.group { display: grid; grid-template-columns: auto 1fr auto; gap: 20px 24px; align-items: center; padding: 22px 26px; background: var(--white); border: 1px solid var(--border); border-radius: var(--r-m); transition: border-color .2s var(--ease), transform .2s var(--ease); }
+.group:hover { border-color: var(--green); transform: translateY(-2px); }
+.group__icon { width: 56px; height: 56px; display: grid; place-items: center; border-radius: 14px; flex: none; }
+.group--whatsapp .group__icon { background: var(--wa); color: #06260f; }
+.group--facebook .group__icon { background: var(--fb); color: #fff; }
+.group__name { font-size: 1.25rem; overflow-wrap: anywhere; }
+.group__desc { color: var(--text-3); margin-top: 4px; }
+.group__flag { margin-top: 8px; font-size: .82rem; color: var(--amber-text); background: var(--amber-bg); display: inline-block; padding: 2px 10px; border-radius: 6px; }
+
+/* Facebook cards stack (two across), WhatsApp cards run as rows */
+.comm__list--two .group { grid-template-columns: auto 1fr; align-items: start; }
+.comm__list--two .group .btn { grid-column: 1 / -1; justify-self: start; }
+.comm--fb .group { background: var(--bg); }
+
+@media (max-width: 760px) {
+  .comm__list--two { grid-template-columns: 1fr; }
+  .group { grid-template-columns: auto 1fr; padding: 20px; }
+  .group .btn { grid-column: 1 / -1; width: 100%; }
+}
+
+.invite { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; justify-content: space-between; margin-top: 40px; padding: 24px 28px; background: var(--green); color: #fff; border-radius: var(--r-m); }
+.invite h3 { font-size: 1.3rem; }
+.invite p { color: var(--muted); margin-top: 4px; max-width: 48ch; }
+
+.comm__same { margin: -28px 0 28px; padding: 14px 18px; background: var(--white); border: 1px solid var(--border); border-inline-start: 4px solid var(--lime); border-radius: var(--r-s); max-width: 70ch; color: var(--text-3); }

@@ -1,0 +1,48 @@
+.about-hero { padding-block: clamp(40px, 6vw, 80px) clamp(32px, 5vw, 56px); }
+.about-hero h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); max-width: 18ch; letter-spacing: -.035em; }
+html[lang='ur'] .about-hero h1 { letter-spacing: 0; line-height: 1.35; }
+.about-hero__lead { margin-top: 28px; max-width: 48ch; font-size: clamp(1.1rem, 1.8vw, 1.35rem); color: var(--text-3); }
+
+.ab { padding-block: clamp(40px, 6vw, 72px); border-top: 1px solid var(--border); }
+.ab__grid, .why__grid, .aff__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: clamp(20px, 6vw, 88px); align-items: start; }
+.ab__title { font-size: clamp(1.5rem, 2.6vw, 2.1rem); position: sticky; top: calc(var(--nav-h) + 24px); }
+.ab__body { max-width: 62ch; display: grid; gap: 18px; font-size: 1.08rem; }
+.ab__body p { color: var(--text); }
+.ab__big { font-family: var(--font-head); font-size: clamp(1.4rem, 2.6vw, 2rem); line-height: 1.3; letter-spacing: -.015em; }
+html[lang='ur'] .ab__big { font-family: var(--font-ur); line-height: 1.7; }
+.ab__body .btn { justify-self: start; }
+.ab__counts { display: flex; gap: 32px; flex-wrap: wrap; color: var(--text-3); }
+.ab__counts strong { font-family: var(--font-head); font-size: 2.4rem; color: var(--green); margin-inline-end: 6px; }
+.ab__note { font-size: .95rem; color: var(--text-3); border-inline-start: 3px solid var(--lime); padding-inline-start: 14px; }
+@media (max-width: 760px) { .ab__grid, .why__grid, .aff__grid { grid-template-columns: 1fr; } .ab__title { position: static; } }
+
+.why { background: var(--lime); color: var(--green); padding-block: clamp(56px, 8vw, 104px); }
+.why__quote { font-family: var(--font-head); font-weight: 700; font-size: clamp(1.5rem, 2.8vw, 2.3rem); line-height: 1.2; letter-spacing: -.025em; margin: 0; text-wrap: balance; }
+html[lang='ur'] .why__quote { font-family: var(--font-ur); line-height: 1.6; letter-spacing: 0; }
+.why__p { margin-top: 24px; max-width: 52ch; font-size: 1.08rem; }
+
+.ticks li { position: relative; padding: 14px 0; padding-inline-start: 34px; border-bottom: 1px solid var(--border); }
+.ticks li::before { content: ''; position: absolute; inset-inline-start: 4px; top: 22px; width: 12px; height: 12px; background: var(--lime); border: 2px solid var(--green); transform: rotate(45deg); }
+
+.welfare > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 16px 28px; padding: 18px 0; border-bottom: 1px solid var(--border); }
+.welfare dt { font-family: var(--font-head); font-weight: 700; font-size: 1.2rem; }
+html[lang='ur'] .welfare dt { font-family: var(--font-ur); }
+.welfare dd { color: var(--text-3); }
+@media (max-width: 560px) { .welfare > div { grid-template-columns: 1fr; gap: 4px; } }
+
+.message { padding-block: clamp(56px, 8vw, 104px); background: var(--white); border-block: 1px solid var(--border); }
+.message__title { font-size: clamp(1.8rem, 3.4vw, 2.6rem); margin-bottom: 36px; max-width: 24ch; }
+.message__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 3vw, 32px); }
+.message__card { margin: 0; padding: clamp(22px, 3vw, 36px); background: var(--bg); border: 1px solid var(--border); border-radius: var(--r-m); display: grid; gap: 14px; align-content: start; }
+.message__card figcaption { font-size: .88rem; font-weight: 600; color: var(--text-3); padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+.message__card[lang='ur'] { font-family: var(--font-ur); font-size: 1.2rem; line-height: 2.1; }
+.message__card[lang='ur'] figcaption { font-size: .95rem; }
+.message__salaam { font-size: 1.35em; color: var(--green); }
+@media (max-width: 820px) { .message__grid { grid-template-columns: 1fr; } }
+
+.aff { background: var(--green); color: #fff; padding-block: clamp(56px, 8vw, 104px); }
+.aff h2 { font-size: clamp(1.9rem, 3.6vw, 3rem); }
+.aff__text { margin-top: 20px; font-size: 1.15rem; color: rgba(255, 255, 255, .85); max-width: 46ch; }
+.aff__not h3 { font-size: 1.05rem; color: var(--lime); margin-bottom: 14px; letter-spacing: 0; }
+.aff__not li { padding: 12px 0; border-top: 1px solid rgba(255, 255, 255, .2); }
+.aff__not li::before { content: '×'; margin-inline-end: 12px; color: var(--lime); font-weight: 700; }
