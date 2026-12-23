@@ -504,8 +504,8 @@ const monthlyReports = [
     month: "December",
     year: 2026,
     published: true,
-    total: 66350,
-    spend: 66350,
+    total: 70350,
+    spend: 70350,
     left: 0,
     cases: [
       "10,000 ek safeed posh ghar ko diye",
@@ -514,6 +514,7 @@ const monthlyReports = [
       "10,000 ka rashan le kar ek bewa ko diya",
       "21,350 masjid ke geyser ka kaam karwane mein diye",
       "10,000 ka rashan ek safeed posh ghar ko diya",
+      "4,000 ek safeed posh ghar ko diye jahan inteqal hua tha aur qabar ke intezam ki istitaat nahi thi",
     ],
   },
 ];
